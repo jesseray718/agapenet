@@ -1,0 +1,11 @@
+
+# --- openroot/sqlite/venv hygiene (staged overhaul) ---
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.zim
+*.gguf
