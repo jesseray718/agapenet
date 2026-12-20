@@ -1,20 +1,11 @@
-# Byte-compiled / optimized / DLL files
+
+# --- openroot/sqlite/venv hygiene (staged overhaul) ---
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Environments
 .venv/
 venv/
-ENV/
-env/
-
-# OS / Editor artifacts
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Logs & Sync temporaries
-*.log
-*.tmp
+*.zim
+*.gguf
