@@ -19,3 +19,9 @@ Supporting spoke.
 - [Reticulum](https://github.com/jesseray718/Reticulum)
 - [LXMF](https://github.com/jesseray718/LXMF)
 - [agape-primitives](https://github.com/jesseray718/agape-primitives)
+
+<!-- BEGIN:AGAPENET-SCOPE -->
+## Scope & Benchmark Boundaries
+- Retrieval and cooperative routing experiments anchored on `agape_pod_search_v6.py`.
+- Synergy multipliers and joule-efficiency figures represent benchmark/simulation models unless paired with a sealed measurement ledger.
+<!-- END:AGAPENET-SCOPE -->
