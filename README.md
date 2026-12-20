@@ -1,27 +1,13 @@
-# agapenet
+# agapenet — AeroCement Commons Ecosystem
 
-**Agape-oriented networking and cooperation fabric within the OpenRoot lattice.**
+Cooperative retrieval and synergy benchmark (`agape_pod_search_v6.py`) for AeroCement Commons knowledge pods.
 
-## What this is
-Networking and mesh-oriented patterns intended to support cooperative, offline-capable systems.
+> **Evidence boundary:** Physical energy and material claims remain **model-derived / unmeasured** (`hypothesis_pending_bench` / `OPEN`) until P1–P5 bench logs are published. Hash chains, FTS5 pods, and OTS proofs are **measured and operational**.
 
-## Role in the Lattice
-Provides networking-oriented pieces that align with the Agape cooperation layer and the wider mesh tools (Reticulum, LXMF, etc.).
+## Ecosystem Front Door
+* **Core substrate & whitepaper:** [jesseray718/openroot](https://github.com/jesseray718/openroot)
+* **Four-role material:** Open-cell, carbon-doped, fibre-reinforced foamed cement (volumetric solar absorber, diurnal thermal store, evaporative labyrinth wick, castable structure).
+* **Headline test (P1):** 40 °C, 20% RH, 2 kg/h RMH + pre-dried air through wetted open-cell aerocement labyrinth (>= 8 m²) -> >= 30 kWh chilled air / 24 h at <= 20 °C outlet, >= 45 L evaporated.
 
-## Bigger Picture
-Communication that still functions when infrastructure is intermittent is required for any real offline-first lattice. This repository contributes to that capability under a cooperation-first design.
-
-## Current Status
-Supporting spoke.
-
-## Related
-- [openroot](https://github.com/jesseray718/openroot)
-- [Reticulum](https://github.com/jesseray718/Reticulum)
-- [LXMF](https://github.com/jesseray718/LXMF)
-- [agape-primitives](https://github.com/jesseray718/agape-primitives)
-
-<!-- BEGIN:AGAPENET-SCOPE -->
-## Scope & Benchmark Boundaries
-- Retrieval and cooperative routing experiments anchored on `agape_pod_search_v6.py`.
-- Synergy multipliers and joule-efficiency figures represent benchmark/simulation models unless paired with a sealed measurement ledger.
-<!-- END:AGAPENET-SCOPE -->
+## Verification
+* Run `bash scripts/verify_manifest.sh` (if present) and verify `main` matches `origin/main` after P1–P5 receipt updates.
